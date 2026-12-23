@@ -30,6 +30,18 @@ By default skills install for GitHub Copilot. Use `--agent` to target another
 agent (for example `--agent claude-code`), and `--pin <tag-or-sha>` to lock to a
 specific version.
 
+### GitHub Copilot app
+
+The desktop app automatically picks up skills installed for GitHub Copilot.
+Run one of the commands above in a terminal: for project scope, run it from
+the repository where you want to use the skill; for user scope, add
+`--scope user` to make the skill available across repositories.
+
+In the app, open **Customize** and select **Skills**. If you're on **Installed**
+and the search filter says **Plugins**, switch it to **Skills**. This repository
+ships standalone skills, so it won't appear as a plugin with an on/off toggle.
+See [Adding agent skills](https://docs.github.com/en/copilot/how-tos/github-copilot-app/customize-github-copilot-app#adding-agent-skills).
+
 ## Update
 
 Installed skills carry source metadata, so [`gh skill update`](https://cli.github.com/manual/gh_skill_update)
