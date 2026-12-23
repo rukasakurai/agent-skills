@@ -11,6 +11,7 @@ Reusable agent skills that can be installed across repositories and machines.
 | [`microsoft-foundry-resources`](skills/microsoft-foundry-resources/SKILL.md) | Choose the correct Azure ARM resource provider and `kind` for Microsoft Foundry (formerly Azure AI Foundry) and Azure Machine Learning, across the modern Foundry resource and hub-based (classic) architectures. |
 | [`latest-stable-version`](skills/latest-stable-version/SKILL.md) | Verify and select the latest stable (non-preview) release before pinning or bumping a dependency version — ARM/Bicep API versions, NuGet, npm, PyPI, Go modules, or container images. |
 | [`microsoft-product-updates`](skills/microsoft-product-updates/SKILL.md) | Fetch and interpret recent Microsoft product updates (Azure and GitHub) from their authoritative change feeds, reading lifecycle signals (GA, preview, retirement) consistently to spot what recently changed for a product. |
+| [`session-wrap-up`](skills/session-wrap-up/SKILL.md) | Review knowledge and files worth keeping mid-session, or check whether a session and its descendants are ready for manual deletion or archival. |
 
 ## Install
 
