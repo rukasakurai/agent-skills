@@ -52,7 +52,7 @@ Act only within explicit authorization for each operation. Recheck dependencies 
 
 ## Report readiness
 
-Give one row per session, deepest first: **session | PR status | preservation and outstanding work | revisit value and why | estimated space freed | verdict and reasons**. Include evidence or references and name any unchecked items.
+Account for every session in the tree and give each a clear verdict. Keep ready sessions brief; explain blockers, outstanding work, unchecked items, and relevant evidence. Include PR status, what is preserved or at risk, revisit value, and estimated savings where relevant. Choose prose, a list, or a table to fit the findings.
 
 - **Ready to be deleted**: necessary work is durably preserved, required checks are satisfied, and remaining history has little revisit value.
 - **Ready to archive**: required checks are satisfied, but optional context is worth revisiting and the host's archive retains it. Archival is not a substitute for saving work that would disappear.
