@@ -4,7 +4,7 @@ Reusable agent skills that can be installed across repositories and machines.
 
 An **Agent Plugin** is a self-contained directory with a manifest and optional components, as defined by the [Agent Plugins specification](https://agent-plugins.org/specification).
 
-This repository is also an Agent Plugin named `agent-skills`: its root [`plugin.json`](plugin.json) exposes every skill under `skills/` as one plugin that you can turn on or off together.
+This repository is also an Agent Plugin named `rukasakurai-agent-skills`: its root [`plugin.json`](plugin.json) exposes every skill under `skills/` as one plugin that you can turn on or off together.
 
 ## Skills
 
@@ -47,13 +47,13 @@ to avoid duplicate skills.
 
 **As a plugin (one switch for all skills).** In the app, open **Customize**,
 select the marketplace settings control next to the marketplace dropdown, and
-add `rukasakurai/agent-skills`. Then find **agent-skills** on **Browse**, click
+add `rukasakurai/agent-skills`. Then find **rukasakurai-agent-skills** on **Browse**, click
 **Install**, and turn it on or off under **Installed**. The Copilot CLI
 equivalent:
 
 ```sh
 copilot plugin marketplace add rukasakurai/agent-skills
-copilot plugin install agent-skills@rukasakurai-agent-skills
+copilot plugin install rukasakurai-agent-skills@rukasakurai-agent-skills
 ```
 
 **As individual skills (a switch per skill).** Run one of the `gh skill install`
@@ -86,7 +86,7 @@ gh skill update --dry-run
 ```
 
 If you installed the plugin, update it from the app's **Installed** page or
-with `copilot plugin update agent-skills`.
+with `copilot plugin update rukasakurai-agent-skills`.
 
 ## Layout
 
