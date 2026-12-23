@@ -2,6 +2,8 @@
 
 Reusable agent skills that can be installed across repositories and machines.
 
+An **Agent Plugin** is a self-contained directory with a manifest and optional components, as defined by the [Agent Plugins specification](https://agent-plugins.org/specification).
+
 ## Skills
 
 | Skill | Description |
