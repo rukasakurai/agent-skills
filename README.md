@@ -15,15 +15,21 @@ Reusable agent skills that can be installed across repositories and machines.
 
 ## Install
 
-Install a skill with the [`gh skill`](https://cli.github.com/manual/gh_skill_install)
+Install one or all skills with the [`gh skill`](https://cli.github.com/manual/gh_skill_install)
 command (requires GitHub CLI v2.90.0+):
 
 ```sh
-# Install into the current repository (project scope)
+# Install one skill into the current repository (project scope)
 gh skill install rukasakurai/agent-skills draft-github-issue
 
-# Install for use everywhere (user scope)
+# Install one skill for use everywhere (user scope)
 gh skill install rukasakurai/agent-skills draft-github-issue --scope user
+
+# Install all skills into the current repository (project scope)
+gh skill install rukasakurai/agent-skills --all
+
+# Install all skills for use everywhere (user scope)
+gh skill install rukasakurai/agent-skills --all --scope user
 ```
 
 By default skills install for GitHub Copilot. Use `--agent` to target another
