@@ -1,7 +1,6 @@
 ---
 name: microsoft-foundry-resources
 description: 'Choose the correct Azure ARM resource provider, type, and kind when writing Bicep, ARM, or Terraform for Microsoft Foundry (formerly Azure AI Foundry) and Azure Machine Learning. Use to pick between the modern Foundry resource (Microsoft.CognitiveServices) and the hub-based/classic or Azure Machine Learning resources (Microsoft.MachineLearningServices), whose providers differ even though the platform brand is shared.'
-argument-hint: Describe the Foundry scenario or resource you need the ARM identifier for
 ---
 
 # Microsoft Foundry Resource Reference

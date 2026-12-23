@@ -1,7 +1,6 @@
 ---
 name: authoring-agent-skills
 description: 'Create, update, or retire an agentskills.io Agent Skill (a SKILL.md plus optional references/, scripts/, assets/) so its description reliably triggers the model and its body stays lean. Use when writing or reviewing a SKILL.md, wording a skill description, deciding what belongs in a skill, or planning a skill lifecycle (sharing, installing, updating, retiring).'
-argument-hint: Describe the skill you are creating, updating, or retiring
 ---
 
 # Authoring Agent Skills

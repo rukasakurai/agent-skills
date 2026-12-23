@@ -1,7 +1,6 @@
 ---
 name: session-wrap-up
 description: 'Identifies knowledge and files a fresh session would lose and checks whether a session and its descendants are ready for manual deletion or archival. Use to review what to keep mid-session, preserve lessons before cleanup, wrap up a session, or decide whether it is safe to delete or archive.'
-argument-hint: Specify the session and whether to review what to keep or perform a full wrap-up
 ---
 
 # Session Wrap-up
