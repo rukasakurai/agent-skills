@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "agent-skills",
+      "name": "rukasakurai-agent-skills",
       "source": ".",
       "description": "Reusable agent skills that can be installed across repositories and machines.",
       "author": {

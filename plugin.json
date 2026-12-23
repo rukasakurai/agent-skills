@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "agent-skills",
+  "name": "rukasakurai-agent-skills",
   "description": "Reusable agent skills that can be installed across repositories and machines.",
   "author": {
     "name": "rukasakurai",
