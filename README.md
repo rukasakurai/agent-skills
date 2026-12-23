@@ -2,6 +2,10 @@
 
 Reusable agent skills that can be installed across repositories and machines.
 
+An **Agent Plugin** is a self-contained directory with a manifest and optional components, as defined by the [Agent Plugins specification](https://agent-plugins.org/specification).
+
+This repository is also an Agent Plugin named `agent-skills`: its root [`plugin.json`](plugin.json) exposes every skill under `skills/` as one plugin that you can turn on or off together.
+
 ## Skills
 
 | Skill | Description |
@@ -15,20 +19,52 @@ Reusable agent skills that can be installed across repositories and machines.
 
 ## Install
 
-Install a skill with the [`gh skill`](https://cli.github.com/manual/gh_skill_install)
+Install one or all skills with the [`gh skill`](https://cli.github.com/manual/gh_skill_install)
 command (requires GitHub CLI v2.90.0+):
 
 ```sh
-# Install into the current repository (project scope)
+# Install one skill into the current repository (project scope)
 gh skill install rukasakurai/agent-skills draft-github-issue
 
-# Install for use everywhere (user scope)
+# Install one skill for use everywhere (user scope)
 gh skill install rukasakurai/agent-skills draft-github-issue --scope user
+
+# Install all skills into the current repository (project scope)
+gh skill install rukasakurai/agent-skills --all
+
+# Install all skills for use everywhere (user scope)
+gh skill install rukasakurai/agent-skills --all --scope user
 ```
 
 By default skills install for GitHub Copilot. Use `--agent` to target another
 agent (for example `--agent claude-code`), and `--pin <tag-or-sha>` to lock to a
 specific version.
+
+### GitHub Copilot app
+
+Use these skills in the GitHub Copilot app in one of two ways. Choose one route
+to avoid duplicate skills.
+
+**As a plugin (one switch for all skills).** In the app, open **Customize**,
+select the marketplace settings control next to the marketplace dropdown, and
+add `rukasakurai/agent-skills`. Then find **agent-skills** on **Browse**, click
+**Install**, and turn it on or off under **Installed**. The Copilot CLI
+equivalent:
+
+```sh
+copilot plugin marketplace add rukasakurai/agent-skills
+copilot plugin install agent-skills@rukasakurai-agent-skills
+```
+
+**As individual skills (a switch per skill).** Run one of the `gh skill install`
+commands above in a terminal: for project scope, run it from the repository
+where you want to use the skill; for user scope, add `--scope user`. The app
+picks up skills installed for GitHub Copilot automatically. Open **Customize**
+and select **Skills**. If you're on **Installed** and the search filter says
+**Plugins**, switch it to **Skills**.
+
+See [Adding agent skills](https://docs.github.com/en/copilot/how-tos/github-copilot-app/customize-github-copilot-app#adding-agent-skills)
+and [Adding plugins](https://docs.github.com/en/copilot/how-tos/github-copilot-app/customize-github-copilot-app#adding-plugins).
 
 ## Update
 
@@ -49,9 +85,22 @@ gh skill update --all
 gh skill update --dry-run
 ```
 
+If you installed the plugin, update it from the app's **Installed** page or
+with `copilot plugin update agent-skills`.
+
 ## Layout
 
 Each skill lives in its own folder under `skills/<skill-name>/` with a
 `SKILL.md` whose `name` matches the folder name. This follows the
 [Agent Skills specification](https://agentskills.io) `skills/*/SKILL.md`
 discovery convention, so a default `gh skill install` works without extra flags.
+
+The same layout makes the repository root an Agent Plugin: `plugin.json`
+declares the [Agent Plugins 1.0](https://agent-plugins.org/specification)
+manifest, and `.github/plugin/marketplace.json` lists it so Copilot clients can
+add this repository as a marketplace.
+
+Keep each `SKILL.md` frontmatter to fields defined by the Agent Skills
+specification (`name`, `description`, `license`, `compatibility`, `metadata`,
+`allowed-tools`). Agent Plugins clients skip skills that have other fields, such
+as `argument-hint`, so such a skill would be missing from the plugin.

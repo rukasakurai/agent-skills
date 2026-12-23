@@ -1,0 +1,24 @@
+{
+  "name": "rukasakurai-agent-skills",
+  "owner": {
+    "name": "rukasakurai",
+    "url": "https://github.com/rukasakurai"
+  },
+  "metadata": {
+    "description": "Reusable agent skills that can be installed across repositories and machines."
+  },
+  "plugins": [
+    {
+      "name": "agent-skills",
+      "source": ".",
+      "description": "Reusable agent skills that can be installed across repositories and machines.",
+      "author": {
+        "name": "rukasakurai",
+        "url": "https://github.com/rukasakurai"
+      },
+      "homepage": "https://github.com/rukasakurai/agent-skills",
+      "repository": "https://github.com/rukasakurai/agent-skills",
+      "keywords": ["agent-skills", "skills"]
+    }
+  ]
+}

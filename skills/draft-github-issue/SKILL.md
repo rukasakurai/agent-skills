@@ -1,7 +1,6 @@
 ---
 name: draft-github-issue
 description: 'File a GitHub issue from a bug report, discussion, or analysis using the gh CLI. Use to create, draft, or open a problem-focused issue that stays lean and leaves implementation freedom to the assignee.'
-argument-hint: Describe the problem or paste the discussion to turn into an issue
 ---
 
 # Draft GitHub Issue

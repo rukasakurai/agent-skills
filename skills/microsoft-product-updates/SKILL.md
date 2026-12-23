@@ -1,7 +1,6 @@
 ---
 name: microsoft-product-updates
 description: 'Fetch and interpret recent Microsoft product updates (Azure and GitHub) from their authoritative change feeds — the Azure release communications JSON API and the GitHub changelog WordPress REST API — reading lifecycle signals (GA, public/private preview, in development, retirement) consistently. Use when you need "what recently changed for product Y" over a date window, e.g. checking whether pinned versions or GA/preview claims in a repo have gone stale.'
-argument-hint: Name the product area (Azure and/or GitHub) and the date window you care about
 ---
 
 # Microsoft Product Updates

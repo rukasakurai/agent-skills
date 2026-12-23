@@ -1,7 +1,6 @@
 ---
 name: latest-stable-version
 description: 'Verify and select the latest stable (non-preview) release before pinning or bumping a dependency version — ARM/Bicep API versions, NuGet, npm, PyPI, Go modules, or container images. Use when adding or changing a pinned version, or when reviewing a change that pins one, to avoid shipping outdated or preview versions.'
-argument-hint: Name the dependency (and ecosystem) whose version you are pinning or reviewing
 ---
 
 # Latest Stable Version
