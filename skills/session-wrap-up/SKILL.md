@@ -20,7 +20,7 @@ For a full wrap-up, recursively enumerate **every session created or coordinated
 
 ## Review what would be lost
 
-1. Read available history, including checkpoints covering compacted turns, corrections, relevant descendant work, drafts, attachments, and generated files. Trace final outcomes, why choices were made, failed approaches and what fixed them, unfinished work, and anything expensive or impossible to reproduce.
+1. Read available history, including checkpoints covering compacted turns, corrections, relevant descendant work, drafts, attachments, and generated files. Compare outcomes with the session's original goal and later changes in direction; say whether it was achieved, partly achieved, superseded by the user's choice, or unclear. Surface important problems, ideas, and follow-ups raised along the way, even if unrelated; note what needs preservation or a decision. Don't treat every side idea as a blocker.
 2. Compare each candidate with the actual durable record: current code and tests, documentation, commits, issues, pull requests, or retained files. Cite the evidence. Distinguish **already covered**, **missing**, **stale**, **contradictory**, and **unverified**. Do not turn a superseded conclusion into advice or assume that a link will survive deletion.
 3. Look for repeated prompts, manual steps, and preventable errors. Identify the cause and the smallest useful intervention. Prefer correcting an existing document, skill, or instruction; suggest a script for repeatable work, a regression test for a demonstrated failure, or an issue or handoff for unfinished work. Recommend nothing when the durable record is sufficient.
 
@@ -52,7 +52,7 @@ Act only within explicit authorization for each operation. Recheck dependencies 
 
 ## Report readiness
 
-Give one row per session, deepest first: **session | PR status | preservation and outstanding work | revisit value and why | estimated space freed | verdict and reasons**. Include evidence or references and name any unchecked items.
+Account for every session in the tree and give each a clear verdict. Keep ready sessions brief; explain blockers, outstanding work, unchecked items, and relevant evidence. Include PR status, what is preserved or at risk, revisit value, and estimated savings where relevant.
 
 - **Ready to be deleted**: necessary work is durably preserved, required checks are satisfied, and remaining history has little revisit value.
 - **Ready to archive**: required checks are satisfied, but optional context is worth revisiting and the host's archive retains it. Archival is not a substitute for saving work that would disappear.
