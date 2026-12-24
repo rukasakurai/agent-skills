@@ -85,8 +85,24 @@ gh skill update --all
 gh skill update --dry-run
 ```
 
-If you installed the plugin, update it from the app's **Installed** page or
-with `copilot plugin update rukasakurai-agent-skills`.
+### Update the plugin
+
+An installed plugin is a copy, so changes to this repository reach you only when
+you update it.
+
+**In the GitHub Copilot app.** Open **Customize**, then **Installed**. Open the
+**⋯** menu next to `rukasakurai-agent-skills` (or right-click it) and choose
+**Update**. New chats use the updated skills. The **Update** button in the
+**Plugins** section header updates every installed plugin, not just this one.
+The app doesn't update plugins on its own unless you turn on **Automatic
+updates**, which is off by default and appears in the menu next to that
+**Update** button.
+
+**In a terminal.**
+
+```sh
+copilot plugin update rukasakurai-agent-skills@rukasakurai-agent-skills
+```
 
 ## Layout
 
