@@ -10,6 +10,7 @@
   "plugins": [
     {
       "name": "rukasakurai-agent-skills",
+      "version": "0.1.0",
       "source": ".",
       "description": "Reusable agent skills that can be installed across repositories and machines.",
       "author": {

@@ -104,6 +104,11 @@ updates**, which is off by default and appears in the menu next to that
 copilot plugin update rukasakurai-agent-skills@rukasakurai-agent-skills
 ```
 
+When releasing plugin changes, bump `version` in `plugin.json` and the
+matching plugin entry in `.github/plugin/marketplace.json` together.
+While on `0.x`, bump the patch version for fixes and the minor version
+for new skills or breaking changes. Skip README-only changes.
+
 ## Layout
 
 Each skill lives in its own folder under `skills/<skill-name>/` with a
